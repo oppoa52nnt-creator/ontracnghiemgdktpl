@@ -1,662 +1,640 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="utf-8">
+<html lang="vi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ôn thi trắc nghiệm</title>
+<title>Trắc nghiệm EU – 70 câu</title>
 <style>
-:root{--bg:#f6f7fb;--card:#fff;--tx:#1d2230;--mu:#6b7385;--bd:#dde1ea;--pr:#4361ee;--ok:#1b9e5a;--okb:#e3f6ec;--no:#d93a3a;--nob:#fde8e8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141b;--card:#1b1f2a;--tx:#e8ebf3;--mu:#9099ae;--bd:#2d3342;--pr:#7b93ff;--ok:#43c985;--okb:#15332393;--no:#ff6b6b;--nob:#3a1d1f;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#12141b;--card:#1b1f2a;--tx:#e8ebf3;--mu:#9099ae;--bd:#2d3342;--pr:#7b93ff;--ok:#43c985;--okb:#15332393;--no:#ff6b6b;--nob:#3a1d1f;color-scheme:dark}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:720px;margin:0 auto;padding:20px 16px 40px}
-h1{font-size:1.4rem;margin:0 0 4px}.mu{color:var(--mu);font-size:.9rem}
-.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:18px;margin-top:14px}
-textarea{width:100%;min-height:200px;border:1px solid var(--bd);border-radius:10px;padding:10px;background:var(--bg);color:var(--tx);font:14px/1.5 ui-monospace,Menlo,Consolas,monospace;resize:vertical}
-label.ck{display:flex;gap:8px;align-items:center;margin:8px 0;cursor:pointer}
-button{font:inherit;border:0;border-radius:10px;padding:10px 18px;background:var(--pr);color:#fff;cursor:pointer;font-weight:600}
-button.sec{background:transparent;color:var(--pr);border:1px solid var(--pr)}
-button:disabled{opacity:.4;cursor:default}
-.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;align-items:center}
-.bar{height:8px;background:var(--bd);border-radius:99px;overflow:hidden;margin:8px 0}
-.bar i{display:block;height:100%;background:var(--pr);transition:width .3s}
-.q{font-size:1.1rem;font-weight:600;margin:6px 0 14px}
-.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--tx);border:1.5px solid var(--bd);margin-bottom:10px;font-weight:400;padding:12px 14px}
-.opt b{min-width:24px;color:var(--pr)}
-.opt:hover:not(:disabled){border-color:var(--pr)}
-.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no)}
-.opt:disabled{opacity:1;cursor:default}
-.fb{margin:6px 0;font-weight:600}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:12px}
-.st{border:1px solid var(--bd);border-radius:12px;padding:12px;text-align:center}
-.st strong{display:block;font-size:1.5rem}
-.big{font-size:2.6rem;font-weight:700;text-align:center;color:var(--pr)}
-.rv{border-top:1px solid var(--bd);padding:12px 0}.rv:first-child{border:0}
-body{padding-bottom:76px}
-footer{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:1px solid var(--bd);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px))}
-.fi{max-width:720px;margin:0 auto;display:flex;justify-content:space-around;gap:8px;text-align:center}
-.fi div{flex:1}.fi strong{display:block;font-size:1.15rem}.fi span{font-size:.75rem;color:var(--mu)}
-.fi .g strong{color:var(--ok)}.fi .r strong{color:var(--no)}
-.hide{display:none}
-</style>
-</head>
-<body>
+:root{--bg:#f1f5fb;--card:#fff;--tx:#1b2430;--mu:#5d6b7e;--bd:#d9e1ee;--pr:#2f5bea;--ok:#16a34a;--okb:#dcfce7;--no:#dc2626;--nob:#fee2e2;--or:#f97316;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1624;--card:#18223a;--tx:#e8eefc;--mu:#9fb0cf;--bd:#2c3b5c;--okb:#12391f;--nob:#45181b}}
+:root[data-theme="dark"]{--bg:#0f1624;--card:#18223a;--tx:#e8eefc;--mu:#9fb0cf;--bd:#2c3b5c;--okb:#12391f;--nob:#45181b}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+header{background:linear-gradient(135deg,#1e3fae,#2f5bea 55%,#6a8dff);color:#fff;padding:26px 16px;text-align:center}
+header h1{margin:0 0 4px;font-size:clamp(20px,5vw,30px)}header p{margin:0;opacity:.9;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:18px;margin-bottom:16px;box-shadow:0 4px 16px rgba(20,40,90,.07)}
+.big{display:block;width:100%;font-size:clamp(18px,4.5vw,24px);font-weight:800;padding:18px;border:0;border-radius:16px;background:linear-gradient(135deg,#f97316,#ef4444);color:#fff;cursor:pointer;box-shadow:0 6px 18px rgba(239,68,68,.35);margin-bottom:16px}
+.big:active{transform:scale(.98)}
+textarea{width:100%;min-height:200px;border:2px dashed var(--pr);border-radius:12px;padding:12px;font:inherit;background:var(--bg);color:var(--tx);resize:vertical}
+.btn{border:0;border-radius:12px;padding:12px 20px;font-weight:700;font-size:16px;cursor:pointer;background:var(--pr);color:#fff}
+.btn.sec{background:transparent;color:var(--pr);border:2px solid var(--pr)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.hint{color:var(--mu);font-size:14px;margin:0 0 10px}
+.chk{display:flex;align-items:center;gap:12px;padding:12px 14px;border:2px solid var(--bd);border-radius:12px;margin-bottom:10px;cursor:pointer;font-weight:600}
+.chk input{width:22px;height:22px;accent-color:var(--pr)}
+.chk:has(input:checked){border-color:var(--pr);background:rgba(47,91,234,.08)}
+.bar{height:10px;background:var(--bd);border-radius:9px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--pr),#6a8dff);width:0;transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--mu);font-size:14px;font-weight:600}
+.q{font-size:clamp(17px,4.2vw,20px);font-weight:700;margin:6px 0 16px}
+.op{display:flex;gap:12px;width:100%;text-align:left;padding:13px 14px;margin-bottom:10px;border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;cursor:pointer}
+.op b{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-size:14px}
+.op:hover:not(:disabled){border-color:var(--pr)}
+.op.sel{border-color:var(--pr);background:rgba(47,91,234,.1)}
+.op.ok{border-color:var(--ok);background:var(--okb)}.op.ok b{background:var(--ok);color:#fff}
+.op.no{border-color:var(--no);background:var(--nob)}.op.no b{background:var(--no);color:#fff}
+.fb{margin:6px 0 0;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--no)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;text-align:center;margin:12px 0}
+.stats div{padding:14px;border-radius:14px;background:var(--bg)}.stats b{display:block;font-size:28px}
+.wrong{border-left:5px solid var(--no);padding:10px 14px;margin:10px 0;background:var(--nob);border-radius:10px}
+.wrong p{margin:4px 0}.hide{display:none}
+</style></head><body>
+<header><h1>🇪🇺 Trắc nghiệm Liên minh châu Âu (EU)</h1><p>70 câu · xáo trộn · chấm điểm cuối bài</p></header>
 <main>
-<h1>📝 Ôn thi trắc nghiệm</h1>
-<div class="mu">Xáo trộn câu hỏi / đáp án, chấm đúng sai ngay và thống kê kết quả.</div>
-
-<section id="setup" class="card">
-<b>Bộ câu hỏi</b>
-<p class="mu">Mỗi câu cách nhau một dòng trống. Dòng đầu là câu hỏi, tiếp theo là các đáp án A–D, cuối cùng là “Đáp án: X”. Có thể dán bộ đề của bạn vào ô dưới.</p>
-<textarea id="src" spellcheck="false"></textarea>
-<label class="ck"><input type="checkbox" id="shQ" checked> Xáo trộn thứ tự câu hỏi</label>
-<label class="ck"><input type="checkbox" id="shA" checked> Xáo trộn đáp án A, B, C, D</label>
-<label class="ck"><input type="checkbox" id="auto"> Chỉ hiện đúng/sai ở cuối bài (chế độ thi thử)</label>
-<div class="row"><button id="go">Bắt đầu làm bài</button><span id="msg" class="mu"></span></div>
+<section class="card" id="setup">
+<h3 style="margin-top:0">Tuỳ chọn <span id="cnt" style="color:var(--mu);font-weight:500"></span></h3>
+<label class="chk"><input type="checkbox" id="oQ">Xáo trộn câu hỏi</label>
+<label class="chk"><input type="checkbox" id="oA">Xáo trộn đáp án</label>
+<label class="chk"><input type="checkbox" id="oE">Chỉ hiện kết quả đúng/sai ở cuối bài (không báo ngay khi chọn)</label>
+<p class="hint">Không tích ô thứ 3: chọn đáp án là hiện ngay xanh (đúng) hoặc đỏ (sai) kèm âm thanh và đáp án đúng.</p>
+<button class="btn" id="bStart" style="width:100%;font-size:18px">▶ Bắt đầu làm bài</button>
 </section>
 
-<section id="quiz" class="card hide">
-<div class="row" style="margin:0;justify-content:space-between"><span id="prog" class="mu"></span><span id="tm" class="mu"></span></div>
+<section class="card hide" id="quiz">
+<div class="meta"><span id="pg"></span><span id="sc"></span></div>
 <div class="bar"><i id="pb"></i></div>
-<div class="q" id="qt"></div>
-<div id="opts"></div>
-<div class="fb" id="fb"></div>
-<div class="row"><button id="nx" disabled>Câu tiếp</button><button class="sec" id="quit">Thoát</button></div>
+<div class="q" id="qt"></div><div id="ops"></div><p class="fb" id="fb"></p>
+<div class="row"><button class="btn sec" id="bPrev">← Câu trước</button><button class="btn" id="bNext">Câu sau →</button><button class="btn sec" id="bQuit" style="margin-left:auto">Thoát</button></div>
 </section>
 
-<section id="res" class="hide">
-<div class="card">
-<div class="big" id="pc"></div>
-<div class="mu" style="text-align:center" id="verdict"></div>
-<div class="stats" id="stats"></div>
-<div class="row"><button id="again">Làm lại toàn bộ</button><button class="sec" id="wrongOnly">Làm lại câu sai</button><button class="sec" id="home">Về trang chính</button></div>
-</div>
-<div class="card"><b>Chi tiết từng câu</b><div id="review"></div></div>
-</section>
+<section class="card hide" id="res"></section>
 </main>
-<footer id="ft" class="hide"><div class="fi">
-<div><strong id="fT">00:00</strong><span>⏱ Thời gian</span></div>
-<div class="g"><strong id="fOk">0</strong><span>✔ Câu đúng</span></div>
-<div class="r"><strong id="fNo">0</strong><span>✘ Câu sai</span></div>
-<div><strong id="fLeft">0</strong><span>Chưa làm</span></div>
-</div></footer>
-
 <script>
-const SAMPLE=`Các cuộc cách mạng tư sản thời kì cận đại bùng nổ nhằm lật đổ chế độ nào?
-A. Chế độ phong kiến hoặc ách thống trị thực dân
-B. Chế độ xã hội chủ nghĩa
-C. Chế độ chiếm hữu nô lệ
-D. Chế độ công nông liên minh
-Đáp án: A
-
-Tiền đề kinh tế của các cuộc cách mạng tư sản Tây Âu và Bắc Mỹ thế kỷ XVI - XVIII là gì?
-A. Nền kinh tế nông nghiệp tự cung tự cấp phát triển mạnh
-B. Sự hình thành và phát triển của phương thức sản xuất tư bản chủ nghĩa
-C. Sự bùng nổ của cuộc Cách mạng khoa học - kỹ thuật hiện đại
-D. Sự sụp đổ hoàn toàn của hệ thống thương mại quốc tế
+const RAW=`Năm 1957, Cộng đồng kinh tế châu Âu được thành lập với bao nhiêu quốc gia thành viên?
+A. 4
+B. 6
+C. 9
+D. 12
 Đáp án: B
 
-Trong các cuộc cách mạng tư sản, lực lượng giữ vai trò lãnh đạo thường là giai cấp nào?
-A. Nông dân và thợ thủ công
-B. Giai cấp tư sản hoặc liên minh tư sản với quý tộc mới
-C. Giai cấp công nhân và bình dân thị dân
-D. Tăng lữ và quý tộc phong kiến
+Năm 1967, Cộng đồng kinh tế châu Âu hợp nhất với hai cộng đồng khác thành tổ chức nào?
+A. Liên minh châu Âu
+B. Cộng đồng châu Âu
+C. Hội đồng châu Âu
+D. Nghị viện châu Âu
 Đáp án: B
 
-Nhiệm vụ dân tộc của các cuộc cách mạng tư sản bao gồm nội dung nào sau đây?
-A. Xóa bỏ chế độ phong kiến chuyên chế và chia đất cho nông dân
-B. Xóa bỏ tình trạng chia cắt lãnh thổ, giành độc lập và thống nhất thị trường
-C. Xác lập quyền bình đẳng tuyệt đối cho giai cấp công nhân
-D. Xây dựng nền kinh tế tập trung quan liêu bao cấp
-Đáp án: B
-
-Động lực chính quyết định đến thắng lợi của các cuộc cách mạng tư sản là lực lượng nào?
-A. Giai cấp tư sản
-B. Tầng lớp quý tộc mới
-C. Quần chúng nhân dân
-D. Các nhà tư tưởng tiến bộ
+Cộng đồng châu Âu năm 1967 được xem là tiền thân của tổ chức nào?
+A. NATO
+B. ASEAN
+C. EU
+D. G7
 Đáp án: C
 
-Một trong những tiền đề về tư tưởng của Cách mạng tư sản Pháp cuối thế kỷ XVIII là gì?
-A. Đạo Tin lành
-B. Trào lưu Triết học Ánh sáng
-C. Chủ nghĩa Mác - Lênin
-D. Nho giáo và Đạo giáo
-Đáp án: B
-
-Nhiệm vụ dân chủ của các cuộc cách mạng tư sản là gì?
-A. Xóa bỏ ách thống trị của chủ nghĩa thực dân
-B. Xóa bỏ chế độ phong kiến, đem lại quyền tự do dân chủ và giải quyết ruộng đất
-C. Thống nhất các quốc gia bị chia cắt thành một thị trường duy nhất
-D. Mở rộng lãnh thổ ra bên ngoài thông qua chiến tranh
-Đáp án: B
-
-Kết quả chung của các cuộc cách mạng tư sản thời kỳ cận đại là gì?
-A. Thiết lập nhà nước của công nhân và nông dân
-B. Lật đổ chính quyền phong kiến/thực dân, xác lập sự thống trị của giai cấp tư sản
-C. Xóa bỏ hoàn toàn chế độ tư hữu trên toàn thế giới
-D. Xây dựng thành công chế độ chủ nghĩa xã hội
-Đáp án: B
-
-Tính chất chung của các cuộc cách mạng tư sản thời kỳ cận đại là gì?
-A. Cách mạng vô sản
-B. Cách mạng dân chủ tư sản
-C. Cách mạng giải phóng dân tộc xã hội chủ nghĩa
-D. Phong trào công nhân tự phát
-Đáp án: B
-
-Ý nghĩa lịch sử quan trọng nhất của các cuộc cách mạng tư sản là gì?
-A. Giải phóng hoàn toàn tầng lớp nông dân khỏi nghèo đói
-B. Mở đường cho lực lượng sản xuất tư bản chủ nghĩa phát triển
-C. Chấm dứt mọi cuộc xung đột quân sự trên thế giới
-D. Đưa giai cấp công nhân lên nắm quyền lãnh đạo nhà nước
-Đáp án: B
-
-Từ thế kỷ XVI đến giữa thế kỷ XIX, chủ nghĩa tư bản được xác lập trước tiên ở khu vực nào?
-A. Châu Á và Châu Phi
-B. Châu Âu và Bắc Mỹ
-C. Châu Mỹ Latinh và Châu Đại Dương
-D. Đông Nam Á và Nam Á
-Đáp án: B
-
-Sự thắng lợi hoàn toàn của chủ nghĩa tư bản đối với chế độ phong kiến ở Âu - Mỹ gắn liền với sự kiện nào?
-A. Cuộc Cách mạng khoa học - kỹ thuật hiện đại
-B. Thành tựu của cuộc Cách mạng công nghiệp lần thứ nhất
-C. Sự ra đời của Liên Hợp Quốc
-D. Sự sụp đổ của Liên bang Xô viết
-Đáp án: B
-
-Đến cuối thế kỷ XIX - đầu thế kỷ XX, chủ nghĩa tư bản chuyển từ giai đoạn tự do cạnh tranh sang giai đoạn nào?
-A. Chủ nghĩa tư bản thương nghiệp
-B. Chủ nghĩa tư bản độc quyền (chủ nghĩa đế quốc)
-C. Chủ nghĩa tư bản nhà nước
-D. Chủ nghĩa xã hội phát triển
-Đáp án: B
-
-Các hình thức tổ chức độc quyền tiêu biểu ở các nước tư bản từ cuối thế kỷ XIX là gì?
-A. Hợp tác xã, Tập đoàn nhà nước, Công ty cổ phần
-B. Cacten, Xyndica, Tơrớt, Găngtơ
-C. Ngân hàng trung ương, Công ty liên doanh
-D. Các tổ chức phi chính phủ
-Đáp án: B
-
-Biểu hiện nổi bật của chủ nghĩa tư bản độc quyền về mặt kinh tế là gì?
-A. Sự tập trung sản xuất và sự xuất hiện của các tổ chức độc quyền
-B. Sự tiêu vong của tư bản tài chính
-C. Việc chia đều tài sản cho nhân dân lao động
-D. Ngăn cấm việc xuất khẩu tư bản ra nước ngoài
-Đáp án: A
-
-Tư bản tài chính là sự kết hợp giữa hai lực lượng nào sau đây?
-A. Tư bản thương nghiệp và tư bản nông nghiệp
-B. Tư bản độc quyền ngân hàng và tư bản độc quyền công nghiệp
-C. Tư bản nhà nước và tư bản tư nhân nhỏ lẻ
-D. Tư bản nước ngoài và tư bản dân tộc
-Đáp án: B
-
-Một trong những đặc điểm nổi bật của chủ nghĩa đế quốc là gì?
-A. Tăng cường viện trợ không hoàn lại cho các nước nghèo
-B. Đẩy mạnh xuất khẩu tư bản và phân chia thế giới về thuộc địa
-C. Xóa bỏ hoàn toàn quân đội và vũ khí
-D. Rút lui khỏi các thị trường quốc tế
-Đáp án: B
-
-Đến đầu thế kỷ XX, hầu hết các nước châu Á, châu Phi và Mỹ Latinh đều trở thành gì?
-A. Các quốc gia tư bản phát triển
-B. Thuộc địa hoặc phụ thuộc của các nước đế quốc
-C. Các nước xã hội chủ nghĩa
-D. Các trung tâm tài chính lớn của thế giới
-Đáp án: B
-
-Nguồn gốc xuất khẩu tư bản của các nước đế quốc cuối thế kỷ XIX là do đâu?
-A. Thiếu hụt vốn đầu tư trong nước
-B. Tích lũy một lượng tư bản khổng lồ "thừa" cần tìm nơi đầu tư sinh lợi cao
-C. Sự tài trợ từ các tổ chức quốc tế
-D. Yêu cầu của các nước thuộc địa
-Đáp án: B
-
-Chủ nghĩa tư bản bành trướng ra toàn cầu nhằm mục đích chính là gì?
-A. Tìm kiếm thị trường, nguồn nguyên liệu và nhân công rẻ mớm
-B. Hỗ trợ các nước chậm phát triển xây dựng hạ tầng
-C. Truyền bá văn hóa dân chủ rộng rãi
-D. Xóa bỏ khoảng cách giàu nghèo giữa các châu lục
-Đáp án: A
-
-Chủ nghĩa tư bản hiện đại là thuật ngữ dùng để chỉ giai đoạn phát triển của CNTB từ thời điểm nào?
-A. Từ sau Cách mạng Tháng Mười Nga năm 1917
-B. Từ sau Chiến tranh thế giới thứ hai (1945) đến nay
-C. Từ đầu thế kỷ XXI đến nay
-D. Từ sau khủng hoảng kinh tế 1929 - 1933
-Đáp án: B
-
-Lực lượng sản xuất của chủ nghĩa tư bản hiện đại phát triển dựa trên nền tảng nào?
-A. Lao động thủ công truyền thống
-B. Thành tựu của cuộc Cách mạng công nghiệp lần thứ ba và thứ tư
-C. Kỹ thuật luyện kim thời cổ đại
-D. Việc khai thác tài nguyên thiên nhiên thô
-Đáp án: B
-
-Sự kết hợp giữa sức mạnh của các tập đoàn độc quyền tư nhân với bộ máy nhà nước tư sản tạo thành thể chế gì?
-A. Chủ nghĩa tư bản tự do cạnh tranh
-B. Chủ nghĩa tư bản độc quyền nhà nước
-C. Chế độ quân chủ lập hiến
-D. Chủ nghĩa tập thể xã hội
-Đáp án: B
-
-Quá trình toàn cầu hóa kinh tế gắn liền với hoạt động nổi bật của lực lượng nào?
-A. Các hộ kinh doanh gia đình
-B. Các tập đoàn đa quốc gia (MNCs) và các định chế tài chính quốc tế
-C. Các tổ chức từ thiện tự phát
-D. Các công đoàn lao động địa phương
-Đáp án: B
-
-Để xoa dịu mâu thuẫn giai cấp, nhà nước tư sản hiện đại đã tiến hành chính sách nào?
-A. Tịch thu toàn bộ tài sản của tầng lớp siêu giàu
-B. Mở rộng và phát triển hệ thống phúc lợi, an sinh xã hội
-C. Bắt buộc mọi người dân lao động nông nghiệp
-D. Cấm thành lập các công đoàn lao động
-Đáp án: B
-
-Một trong những tiềm năng to lớn của chủ nghĩa tư bản hiện đại là gì?
-A. Nguồn lực tài chính mạnh, công nghệ hiện đại và năng lực quản lý cao
-B. Không bao giờ xảy ra khủng hoảng kinh tế
-C. Giải quyết triệt để sự phân hóa giàu nghèo
-D. Bảo vệ tuyệt đối môi trường tự nhiên
-Đáp án: A
-
-Thách thức lớn nhất về mặt kinh tế mà chủ nghĩa tư bản hiện đại phải đối mặt là gì?
-A. Thiếu hụt lực lượng lao động toàn cầu
-B. Nguy cơ khủng hoảng kinh tế - tài chính mang tính chu kỳ
-C. Không thể ứng dụng công nghệ thông tin vào sản xuất
-D. Sự biến mất của thị trường tiêu dùng
-Đáp án: B
-
-Hệ quả xã hội tiêu cực từ mô hình phát triển của chủ nghĩa tư bản hiện đại là gì?
-A. Xóa bỏ hoàn toàn khoảng cách thu nhập trong xã hội
-B. Gia tăng khoảng cách giàu nghèo và mâu thuẫn xã hội sâu sắc
-C. Mọi công dân đều có mức sống bình đẳng như nhau
-D. Sự gia tăng quyền lực cho tầng lớp lao động chân tay
-Đáp án: B
-
-Vấn đề môi trường mà chủ nghĩa tư bản hiện đại đang gánh chịu hậu quả là do đâu?
-A. Việc ngừng hoạt động của các nhà máy công nghiệp
-B. Mô hình tăng trưởng chú trọng lợi nhuận và khai thác quá mức tài nguyên
-C. Do sự phát triển của ngành nông nghiệp sinh thái
-D. Do giảm thiểu sử dụng năng lượng hóa thạch
-Đáp án: B
-
-Khả năng tự điều chỉnh của chủ nghĩa tư bản hiện đại được thể hiện qua việc nào?
-A. Duy trì nguyên vẹn các thể chế kinh tế từ thế kỷ XIX
-B. Thay đổi chính sách quản lý, ứng dụng công nghệ để vượt qua khủng hoảng
-C. Tự xóa bỏ hình thức sở hữu tư nhân
-D. Chuyển giao toàn bộ bộ máy nhà nước cho nhân dân lao động
-Đáp án: B
-
-Cách mạng Tháng Mười Nga năm 1917 thắng lợi đã dẫn đến sự ra đời của nhà nước nào?
-A. Nhà nước tư sản đầu tiên trên thế giới
-B. Nhà nước Xô viết – nhà nước xã hội chủ nghĩa đầu tiên trên thế giới
-C. Liên bang Cộng hòa Xô viết ngay lập tức
-D. Chế độ quân chủ chuyên chế Nga
-Đáp án: B
-
-Lãnh đạo cuộc Cách mạng Tháng Mười Nga năm 1917 và quá trình thành lập Liên Xô là ai?
-A. K. Mác
-B. V.I. Lênin
-C. Ph. Ăng-ghen
-D. J. Xtalin
-Đáp án: B
-
-Sau Cách mạng Tháng Mười, nhân dân Nga phải tiến hành cuộc chiến đấu nào từ 1918 đến 1920?
-A. Chiến tranh chống lại các nước thuộc địa
-B. Chống thù trong (Bạch vệ) và giặc ngoài (14 nước đế quốc can thiệp)
-C. Chiến tranh thế giới thứ nhất
-D. Chiến tranh giành độc lập từ tay phát xít
-Đáp án: B
-
-Yêu cầu khách quan đặt ra cho các nước Cộng hòa Xô viết sau khi kết thúc nội chiến là gì?
-A. Phải phân chia lại ranh giới để thành lập các quốc gia riêng biệt
-B. Liên minh chặt chẽ để khôi phục kinh tế, củng cố quốc phòng và bảo vệ cách mạng
-C. Rút khỏi mọi mối quan hệ đối ngoại với các nước xung quanh
-D. Giải tán chính quyền Xô viết để chuyển sang thể chế tư sản
-Đáp án: B
-
-Nội dung nào phản ánh đúng vấn đề dân tộc cần giải quyết khi thành lập Liên Xô?
-A. Duy trì chính sách chia rẽ dân tộc của Sa hoàng
-B. Xóa bỏ sự bất bình đẳng dân tộc, thực hiện đoàn kết và bình đẳng giữa các dân tộc
-C. Tăng cường quyền lực tuyệt đối cho dân tộc Nga
-D. Ép buộc các dân tộc nhỏ từ bỏ ngôn ngữ riêng
-Đáp án: B
-
-Đại hội các Xô viết toàn Liên Xô lần thứ nhất thông qua Tuyên ngôn và Hiệp ước thành lập Liên Xô vào thời gian nào?
-A. Tháng 10 năm 1917
-B. Ngày 30 tháng 12 năm 1922
-C. Tháng 1 năm 1924
-D. Tháng 8 năm 1945
-Đáp án: B
-
-Một trong 4 nước Cộng hòa Xô viết đầu tiên tham gia thành lập Liên Xô năm 1922 là nước nào?
-A. Cộng hòa Xô viết Liên bang xã hội chủ nghĩa Nga
-B. Cộng hòa Nhân dân Trung Hoa
-C. Cộng hòa Xã hội chủ nghĩa Việt Nam
-D. Cộng hòa Dân chủ Đức
-Đáp án: A
-
-Ngoài Nga, một nước cộng hòa khác cũng nằm trong số 4 thành viên sáng lập Liên Xô là gì?
-A. Ucraina
-B. Ba Lan
-C. Mông Cổ
-D. Triều Tiên
-Đáp án: A
-
-Đến khi hoàn thiện cấu trúc liên bang, Liên bang Xô viết gồm bao nhiêu nước cộng hòa thành viên?
-A. 4 nước
-B. 10 nước
-C. 15 nước
-D. 20 nước
+Hiệp ước Ma-xtrích có hiệu lực vào ngày nào, đánh dấu sự thành lập chính thức của EU?
+A. 1/1/1957
+B. 1/7/1967
+C. 1/11/1993
+D. 1/12/2009
 Đáp án: C
 
-Hiến pháp đầu tiên của Liên bang Xô viết được thông qua vào năm nào?
-A. Năm 1922
-B. Năm 1924
-C. Năm 1936
-D. Năm 1945
+Năm 2021, EU có bao nhiêu quốc gia thành viên?
+A. 25
+B. 27
+C. 28
+D. 30
 Đáp án: B
 
-Việc thành lập Liên Xô có ý nghĩa như thế nào đối với công cuộc xây dựng trong nước?
-A. Tạo điều kiện huy động tối đa tiềm lực để phát triển kinh tế, văn hóa, quốc phòng
-B. Làm gia tăng mâu thuẫn giữa các dân tộc trong liên bang
-C. Khiến nền kinh tế bị phụ thuộc vào các nước tư bản Tây Âu
-D. Giảm bớt khả năng phòng thủ quốc gia
-Đáp án: A
-
-Đối với thế giới, sự ra đời của Liên Xô có ý nghĩa lịch sử gì?
-A. Đánh dấu sự làm chủ tuyệt đối của các nước đế quốc
-B. Cổ vũ mạnh mẽ phong trào cách mạng và giải phóng dân tộc trên toàn cầu
-C. Chấm dứt sự tồn tại của hệ thống tư bản chủ nghĩa
-D. Tạo ra làn sóng chiến tranh xâm lược thuộc địa mới
-Đáp án: B
-
-Sự thành lập Liên Xô đã chứng minh tính đúng đắn của tư tưởng nào về vấn đề dân tộc?
-A. Chủ nghĩa dân tộc hẹp hòi
-B. Chủ nghĩa Mác - Lênin về giải quyết vấn đề dân tộc và xây dựng nhà nước mới
-C. Thuyết phân chia chủng tộc tư bản
-D. Tư tưởng phong kiến tập quyền
-Đáp án: B
-
-Cuộc cách mạng tư sản đầu tiên trên thế giới bùng nổ dưới hình thức chiến tranh giải phóng dân tộc là cuộc cách mạng nào?
-A. Cách mạng tư sản Anh
-B. Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ
-C. Cách mạng tư sản Pháp
-D. Cuộc Đổi mới Meiji ở Nhật Bản
-Đáp án: B
-
-Trong các cuộc cách mạng tư sản cận đại, cuộc cách mạng nào được đánh giá là triệt để nhất?
-A. Cách mạng tư sản Hà Lan
-B. Cách mạng tư sản Anh
-C. Cách mạng tư sản Pháp cuối thế kỷ XVIII
-D. Cuộc cải cách nông nô ở Nga
+Năm 2021, EU chiếm bao nhiêu phần trăm GDP toàn thế giới?
+A. 12,5%
+B. 15,2%
+C. 17,8%
+D. 21,4%
 Đáp án: C
 
-Hình thức tổ chức độc quyền nào dưới đây phổ biến nhất ở Mỹ vào cuối thế kỷ XIX - đầu thế kỷ XX?
-A. Cacten
-B. Xyndica
-C. Tơrớt
-D. Tập đoàn nhà nước
+Mục tiêu của EU khi thành lập được thể hiện qua hiệp ước nào?
+A. Hiệp ước Li-xbon
+B. Hiệp ước Ma-xtrích
+C. Hiệp ước Rô-ma
+D. Hiệp ước Véc-xây
+Đáp án: B
+
+Hiệp ước nào (2009) điều chỉnh mục tiêu của EU cho phù hợp với quá trình mở rộng?
+A. Hiệp ước Ma-xtrích
+B. Hiệp ước Nice
+C. Hiệp ước Li-xbon
+D. Hiệp ước Pa-ri
 Đáp án: C
 
-Hình thức tổ chức độc quyền phổ biến nhất ở Đức vào cuối thế kỷ XIX là gì?
-A. Cacten và Xyndica
-B. Tơrớt
-C. Công ty tư nhân nhỏ
-D. Hợp tác xã nông nghiệp
-Đáp án: A
-
-Tác động lớn nhất của Cách mạng công nghiệp lần thứ hai đến chủ nghĩa tư bản là gì?
-A. Làm suy giảm năng suất lao động
-B. Đẩy nhanh quá trình tập trung sản xuất và hình thành các tổ chức độc quyền
-C. Xóa bỏ hoàn toàn thương mại quốc tế
-D. Khiến các nước tư bản từ bỏ chính sách thuộc địa
+Ba trụ cột của Hiệp ước Ma-xtrích là:
+A. Kinh tế, quân sự, văn hoá
+B. Kinh tế, chính trị, tư pháp
+C. Chính trị, giáo dục, y tế
+D. Tài chính, môi trường, công nghệ
 Đáp án: B
 
-Đặc điểm của tư bản độc quyền nhà nước trong CNTB hiện đại là gì?
-A. Bộ máy nhà nước hoàn toàn độc lập với các tập đoàn kinh tế
-B. Sự kết hợp giữa quyền lực của tập đoàn độc quyền và nhà nước tư sản
-C. Nhà nước làm chủ toàn bộ tư liệu sản xuất và xóa bỏ tư nhân
-D. Các tập đoàn độc quyền bị nhà nước giải thể
+Theo Hiệp ước Ma-xtrích, EU xây dựng liên minh kinh tế và tiền tệ với:
+A. Nhiều đơn vị tiền tệ
+B. Một đơn vị tiền tệ chung
+C. Đồng đô la Mỹ
+D. Hệ thống bản vị vàng
 Đáp án: B
 
-Khủng hoảng tài chính toàn cầu năm 2008 bắt nguồn từ quốc gia tư bản nào?
-A. Anh
-B. Pháp
-C. Mỹ
-D. Nhật Bản
+Liên minh chính trị của EU gồm chính sách đối ngoại, an ninh chung và hợp tác về:
+A. Du lịch, thể thao
+B. Giáo dục, văn hoá
+C. Tư pháp, nội vụ
+D. Nông nghiệp, thuỷ sản
 Đáp án: C
 
-Trước năm 1922, hình thức chính quyền ở các nước cộng hòa Xô viết là gì?
-A. Chính quyền phong kiến Sa hoàng
-B. Các Xô viết đại biểu công nhân, nông dân và binh lính
-C. Nền dân chủ tư sản nghị viện
-D. Chế độ tổng thống tư bản
+Hiệp ước Ma-xtrích hướng đến xây dựng EU thành khu vực như thế nào?
+A. Đóng cửa, độc lập
+B. Tự do và liên kết chặt chẽ
+C. Chỉ hợp tác quân sự
+D. Chỉ hợp tác thương mại
 Đáp án: B
 
-Nước Cộng hòa Xô viết Ngoại Kavkaz khi tham gia thành lập Liên Xô năm 1922 gồm các vùng đất nào?
-A. Nga, Ucraina, Bêlôrussia
-B. Gruzia, Armenia, Azerbaijan
-C. Kazahstan, Uzbekistan, Turkmenistan
-D. Estonia, Latvia, Litva
-Đáp án: B
-
-Mục tiêu cao nhất của chính sách đối ngoại Liên Xô sau khi thành lập là gì?
-A. Xâm lược thuộc địa ở châu Phi
-B. Bảo vệ hòa bình thế giới và hỗ trợ phong trạo cách mạng quốc tế
-C. Trở thành nước đứng đầu hệ thống tư bản
-D. Khai thác tài nguyên từ các nước nhỏ
-Đáp án: B
-
-Sự khác biệt cơ bản giữa CNTB tự do cạnh tranh và CNTB độc quyền là gì?
-A. CNTB độc quyền có sự chi phối của các tổ chức độc quyền và tư bản tài chính
-B. CNTB tự do cạnh tranh sử dụng máy móc hiện đại hơn
-C. CNTB độc quyền không còn bóc lột công nhân
-D. CNTB tự do cạnh tranh đẩy mạnh xâm lược thuộc địa hơn
+Mục tiêu chung hiện nay của EU là xây dựng khu vực:
+A. Dân chủ hơn, hiệu quả hơn, giải quyết tốt hơn các vấn đề toàn cầu
+B. Chỉ tập trung kinh tế nội khối
+C. Tách biệt khỏi các vấn đề toàn cầu
+D. Thống nhất ngôn ngữ và tôn giáo
 Đáp án: A
 
-Yếu tố nào đóng vai trò động lực cốt lõi giúp CNTB hiện đại duy trì sự tăng trưởng kinh tế?
-A. Việc mở rộng diện tích đất nông nghiệp
-B. Áp dụng khoa học - công nghệ và kinh tế tri thức
-C. Khai thác tài nguyên thiên nhiên thô
-D. Gia tăng số giờ làm việc của công nhân
-Đáp án: B
+Cơ quan quyền lực cao nhất của EU là:
+A. Nghị viện châu Âu
+B. Uỷ ban châu Âu
+C. Hội đồng Liên minh châu Âu
+D. Hội đồng châu Âu
+Đáp án: D
 
-Chủ nghĩa tư bản hiện đại có điểm khác biệt nào so với CNTB đầu thế kỷ XX?
-A. Không còn các tập đoàn kinh tế lớn
-B. Có sự xuất hiện của các chính sách phúc lợi xã hội và toàn cầu hóa sâu rộng
-C. Hoàn toàn xóa bỏ mâu thuẫn giai cấp
-D. Từ bỏ việc đầu tư vốn ra nước ngoài
-Đáp án: B
-
-Trong Hiệp ước thành lập Liên Xô (12/1922), nguyên tắc tổ chức quan trọng nhất của Liên bang là gì?
-A. Dựa trên sự ép buộc và phục tùng
-B. Tự nguyện, bình đẳng và giúp đỡ lẫn nhau giữa các dân tộc
-C. Tập trung tuyệt đối quyền hành về tay nước Nga
-D. Phân chia ranh giới theo tiềm lực kinh tế
-Đáp án: B
-
-Lớp người mới xuất hiện trong xã hội tư bản Âu - Mỹ thời kỳ cận đại là lực lượng nào?
-A. Tăng lữ và chúa đất
-B. Tư sản và công nhân (vô sản)
-C. Nông nô và chủ nô
-D. Nông dân và thợ thủ công truyền thống
-Đáp án: B
-
-Văn kiện pháp lý nào của Cách mạng Pháp (1789) đề cao tinh thần "Tự do - Bình đẳng - Bác ái"?
-A. Tuyên ngôn Độc lập
-B. Tuyên ngôn Nhân quyền và Dân quyền
-C. Hiến pháp năm 1791
-D. Đạo luật Trà
-Đáp án: B
-
-Nguyên nhân sâu xa bùng nổ Chiến tranh giành độc lập của 13 thuộc địa Anh ở Bắc Mỹ là gì?
-A. Mâu thuẫn giữa nhân dân Bắc Mỹ với ách thống trị, kìm hãm của thực dân Anh
-B. Mâu thuẫn giữa nông dân và chủ đồn điền
-C. Xung đột tôn giáo giữa các bang
-D. Sự can thiệp quân sự của Pháp vào Bắc Mỹ
+Hội đồng châu Âu gồm:
+A. 27 nguyên thủ các nước thành viên
+B. 27 bộ trưởng ngoại giao
+C. Các nghị sĩ do dân bầu
+D. Chủ tịch và các uỷ viên
 Đáp án: A
 
-Kết quả nổi bật của Cách mạng tư sản Anh ở thế kỷ XVII là gì?
-A. Lập ra chế độ Cộng hòa xã hội chủ nghĩa
-B. Thiết lập chế độ Quân chủ lập hiến
-C. Giải phóng đất nước khỏi ách thực dân
-D. Xóa bỏ hoàn toàn giai cấp tư sản
-Đáp án: B
-
-Trong các nước tư bản cuối thế kỷ XIX, nước nào được mệnh danh là "chủ nghĩa đế quốc thực dân"?
-A. Mỹ
-B. Đức
-C. Anh
-D. Pháp
+Hội đồng châu Âu thường họp mấy lần trong năm?
+A. 2 lần
+B. 3 lần
+C. 4 lần
+D. 12 lần
 Đáp án: C
 
-Đặc điểm của chủ nghĩa đế quốc Pháp cuối thế kỷ XIX là gì?
-A. Chủ nghĩa đế quốc thực dân
-B. Chủ nghĩa đế quốc cho vay lãi
-C. Chủ nghĩa đế quốc quân phiệt hiếu chiến
-D. Chủ nghĩa tư bản đồn điền
-Đáp án: B
+Hội đồng châu Âu KHÔNG có chức năng nào sau đây?
+A. Quyết định đường lối chính trị của EU
+B. Đặt ra đường lối an ninh và đối ngoại chung
+C. Trao đổi về chính sách kinh tế, tiền tệ
+D. Thông qua các dự thảo luật của EU
+Đáp án: D
 
-Đặc điểm của chủ nghĩa đế quốc Đức cuối thế kỷ XIX - đầu thế kỷ XX là gì?
-A. Chủ nghĩa đế quốc quân phiệt, hiếu chiến
-B. Chủ nghĩa đế quốc cho vay lãi
-C. Chủ nghĩa đế quốc thực dân rộng lớn nhất
-D. Chủ nghĩa tư bản ứng dụng sinh học
+Cơ quan làm luật của EU, đại diện cho công dân EU là:
+A. Nghị viện châu Âu
+B. Hội đồng châu Âu
+C. Uỷ ban châu Âu
+D. Toà án châu Âu
 Đáp án: A
 
-Tập đoàn đa quốc gia (MNCs) trong thời kỳ CNTB hiện đại có vai trò như thế nào?
-A. Làm suy yếu nền kinh tế của các quốc gia tư bản
-B. Là lực lượng nòng cốt thúc đẩy quốc tế hóa và toàn cầu hóa kinh tế
-C. Chỉ hoạt động trong lĩnh vực sản xuất nông nghiệp
-D. Bị hạn chế hoạt động bởi mọi chính phủ tư bản
+Nhiệm vụ của Nghị viện châu Âu là:
+A. Đề xuất dự luật, quản lí ngân sách
+B. Lập pháp, giám sát và tài chính
+C. Đại diện chính phủ các nước
+D. Điều hành quân đội
 Đáp án: B
 
-Hạn chế lớn nhất về mặt thể chế của CNTB hiện đại chưa thể khắc phục là gì?
-A. Không thể ứng dụng công nghệ mới vào sản xuất
-B. Mâu thuẫn giữa tính chất xã hội hóa của sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa
-C. Thiếu đội ngũ chuyên gia quản lý kinh tế
-D. Nguồn lực tài chính nhà nước quá nghèo hờn
+Cơ quan điều hành, đại diện cho lợi ích chung của EU là:
+A. Hội đồng châu Âu
+B. Nghị viện châu Âu
+C. Uỷ ban châu Âu
+D. Hội đồng Liên minh châu Âu
+Đáp án: C
+
+Uỷ ban châu Âu có nhiệm vụ nào sau đây?
+A. Chỉ họp 4 lần mỗi năm
+B. Đề xuất, giám sát thực hiện dự luật và quản lí ngân sách
+C. Đại diện công dân bầu cử
+D. Chỉ giải quyết tranh chấp thương mại
 Đáp án: B
 
-Trước khi Liên Xô thành lập, chính sách kinh tế được áp dụng để khôi phục đất nước Nga sau chiến tranh là gì?
-A. Chính sách Cộng sản thời chiến
-B. Chính sách Kinh tế mới (NEP) do Lênin đề xuất
-C. Kế hoạch hóa tập trung 5 năm lần thứ nhất
-D. Chính sách công nghiệp hóa tư bản
+Hội đồng Liên minh châu Âu đại diện cho:
+A. Công dân EU
+B. Các doanh nghiệp
+C. Các chính phủ
+D. Các ngân hàng
+Đáp án: C
+
+Hội đồng Liên minh châu Âu là nơi:
+A. Các nguyên thủ họp mỗi năm 4 lần
+B. Các bộ trưởng EU họp thảo luận các dự thảo luật
+C. Các nghị sĩ bỏ phiếu bầu Chủ tịch
+D. Các thẩm phán xét xử
 Đáp án: B
 
-Quá trình mở rộng thành viên của Liên Xô từ 4 nước lên 15 nước diễn ra trong khoảng thời gian nào?
-A. Từ năm 1922 đến năm 1940
-B. Từ năm 1945 đến năm 1991
-C. Ngay trong ngày 30/12/1922
-D. Sau khi Chiến tranh thế giới thứ hai kết thúc
+Hội đồng Liên minh châu Âu có bao nhiêu tiểu ban và nhóm công tác?
+A. 100
+B. 150
+C. 250
+D. 500
+Đáp án: C
+
+Hội đồng Liên minh châu Âu phụ trách bao nhiêu lĩnh vực khác nhau?
+A. 5
+B. 10
+C. 15
+D. 20
+Đáp án: B
+
+Hiến pháp riêng của các nước thành viên EU phải:
+A. Độc lập hoàn toàn với EU
+B. Phù hợp với hiến pháp của EU
+C. Được EU soạn thảo thay
+D. Bị bãi bỏ
+Đáp án: B
+
+Quyền lực của EU được tăng cường thể hiện ở việc EU có thể:
+A. Giao dịch với tư cách một quốc gia với các quốc gia khác
+B. Thay thế chính phủ các nước
+C. Thu thuế trực tiếp mọi công dân
+D. Thành lập quân đội chung thay quân đội quốc gia
 Đáp án: A
 
-Tên gọi chính thức của nước Nga Xô viết trước khi gia nhập Liên Xô là gì?
-A. Cộng hòa Xô viết Liên bang xã hội chủ nghĩa Nga (RSFSR)
-B. Đế quốc Nga
-C. Liên bang Nga hiện đại
-D. Cộng hòa Dân chủ Nga
+Năm 2021, GDP của EU lớn thứ mấy thế giới?
+A. Thứ nhất
+B. Thứ hai
+C. Thứ ba
+D. Thứ tư
+Đáp án: C
+
+Năm 2021, GDP của EU xếp sau những quốc gia nào?
+A. Nhật Bản và Ấn Độ
+B. Hoa Kỳ và Trung Quốc
+C. Nga và Trung Quốc
+D. Hoa Kỳ và Nhật Bản
+Đáp án: B
+
+GDP/người của EU năm 2021 đạt khoảng bao nhiêu?
+A. 18 234 USD
+B. 28 234 USD
+C. 38 234 USD
+D. 48 234 USD
+Đáp án: C
+
+GDP/người của EU gấp khoảng bao nhiêu lần mức trung bình thế giới?
+A. 1,5 lần
+B. 2,2 lần
+C. 3,1 lần
+D. 5,0 lần
+Đáp án: C
+
+Ba nền kinh tế lớn nhất EU là:
+A. Đức, Pháp, I-ta-li-a
+B. Đức, Tây Ban Nha, Hà Lan
+C. Pháp, Ba Lan, Bỉ
+D. I-ta-li-a, Thuỵ Điển, Áo
 Đáp án: A
 
-Sự tồn tại và phát triển của Liên Xô từ năm 1922 đã để lại bài học gì quý giá cho thế giới?
-A. Bài học về việc xây dựng khối đoàn kết dân tộc trên cơ sở bình đẳng và tự nguyện
-B. Bài học về việc đẩy mạnh chiến tranh xâm lược thuộc địa
-C. Bài học về việc tập trung quyền lực vào tay các tập đoàn kinh tế tư nhân
-D. Bài học về việc đóng cửa nền kinh tế với thế giới bên ngoài
-Đáp án: A`;
-const $=id=>document.getElementById(id);
-$('src').value=SAMPLE;
-let bank=[],run=[],i=0,res=[],t0=0,timer=null,exam=false;
+Ba nền kinh tế lớn nhất EU thuộc nhóm nước phát triển nhất thế giới nào?
+A. G20
+B. G7
+C. BRICS
+D. OPEC
+Đáp án: B
 
-function shuffle(a){a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
-function parse(txt){
-  return txt.replace(/\r/g,'').split(/\n\s*\n/).map(b=>{
-    const ls=b.split('\n').map(s=>s.trim()).filter(Boolean);
-    let q=[],opts=[],ans=null;
-    ls.forEach(l=>{
-      let m=l.match(/^(?:đáp án|dap an|answer|đ\/a)\s*[:：]?\s*([A-Da-d])/i);
-      if(m){ans=m[1].toUpperCase();return}
-      m=l.match(/^([A-Da-d])\s*[\.\):]\s*(.+)$/);
-      if(m){opts.push({k:m[1].toUpperCase(),t:m[2]});return}
-      if(!opts.length)q.push(l);
-    });
-    if(!q.length||opts.length<2||!ans||!opts.some(o=>o.k===ans))return null;
-    return{q:q.join(' '),o:opts.map(o=>({t:o.t,ok:o.k===ans}))};
-  }).filter(Boolean);
-}
-function start(list){
-  exam=$('auto').checked;
-  run=(($('shQ').checked)?shuffle(list):list.slice()).map(x=>({q:x.q,o:$('shA').checked?shuffle(x.o):x.o.slice(),src:x}));
-  res=[];i=0;t0=Date.now();
-  $('setup').classList.add('hide');$('res').classList.add('hide');$('quiz').classList.remove('hide');$('ft').classList.remove('hide');upd();
-  clearInterval(timer);timer=setInterval(tick,1000);tick();show();
-}
-function tick(){const s=Math.floor((Date.now()-t0)/1000),t=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');$('tm').textContent='⏱ '+t;$('fT').textContent=t}
-function upd(){const ok=res.filter(r=>r.ok).length,no=res.filter(r=>r&&!r.ok).length;$('fOk').textContent=ok;$('fNo').textContent=no;$('fLeft').textContent=run.length-ok-no}
-function show(){
-  const q=run[i];
-  $('prog').textContent='Câu '+(i+1)+' / '+run.length;
-  $('pb').style.width=(i/run.length*100)+'%';
-  $('qt').textContent=q.q;$('fb').textContent='';$('fb').className='fb';
-  $('nx').disabled=true;$('nx').textContent=i===run.length-1?'Xem kết quả':'Câu tiếp';
-  const box=$('opts');box.innerHTML='';
-  q.o.forEach((o,k)=>{
-    const b=document.createElement('button');b.className='opt';
-    b.innerHTML='<b>'+'ABCD'[k]+'.</b><span></span>';b.lastChild.textContent=o.t;
-    b.onclick=()=>pick(k);box.appendChild(b);
-  });
-}
-function pick(k){
-  const q=run[i],right=q.o.findIndex(o=>o.ok),bs=[...$('opts').children];
-  res[i]={pick:k,right,ok:k===right};
-  bs.forEach(b=>b.disabled=true);
-  if(exam){bs[k].classList.add('ok');bs[k].style.borderColor='var(--pr)';bs[k].classList.remove('ok')}
-  else{
-    bs[right].classList.add('ok');
-    if(k!==right)bs[k].classList.add('no');
-    $('fb').textContent=k===right?'✔ Chính xác!':'✘ Sai rồi. Đáp án đúng là '+'ABCD'[right]+'.';
-    $('fb').classList.add(k===right?'ok':'no');
-  }
-  $('nx').disabled=false;upd();
-}
-$('nx').onclick=()=>{i++;i<run.length?show():finish()};
+EU là đối tác thương mại hàng đầu của bao nhiêu quốc gia?
+A. 40
+B. 60
+C. 80
+D. 120
+Đáp án: C
+
+Hoạt động thương mại của EU tác động đến thị trường toàn cầu thông qua:
+A. Chỉ xuất khẩu hàng hoá
+B. Xuất nhập khẩu hàng hoá và dịch vụ, mua sắm công, quyền sở hữu trí tuệ
+C. Chỉ nhập khẩu dịch vụ
+D. Chỉ đầu tư tài chính
+Đáp án: B
+
+Năm 2021, trị giá xuất khẩu hàng hoá và dịch vụ của EU chiếm bao nhiêu % toàn cầu?
+A. 13,0%
+B. 21,0%
+C. 31,0%
+D. 41,0%
+Đáp án: C
+
+Giá trị đầu tư ra nước ngoài của EU năm 2021 cao thứ mấy thế giới?
+A. Thứ nhất
+B. Thứ hai
+C. Thứ ba
+D. Thứ năm
+Đáp án: B
+
+Đầu tư của EU tập trung nhiều vào các lĩnh vực:
+A. Nông nghiệp, lâm nghiệp
+B. Dịch vụ, khai thác dầu khí và chế tạo
+C. Du lịch, giải trí
+D. Khai thác than, quặng sắt
+Đáp án: B
+
+Nguồn vốn ODA của EU năm 2021 đạt:
+A. 9,0 tỉ USD
+B. 12,0 tỉ USD
+C. 19,0 tỉ USD
+D. 29,0 tỉ USD
+Đáp án: C
+
+Nguồn vốn ODA của EU có đặc điểm nào?
+A. Thấp nhất thế giới
+B. Cao nhất thế giới
+C. Xếp thứ hai thế giới
+D. Chỉ dành cho nước trong EU
+Đáp án: B
+
+EU góp phần cải thiện môi trường đầu tư ở các nước theo hướng:
+A. Bảo hộ và khép kín
+B. Bình đẳng, minh bạch và thuận lợi hơn
+C. Tăng rào cản thuế quan
+D. Ưu tiên doanh nghiệp EU
+Đáp án: B
+
+Hoạt động tài chính của EU tác động đến thế giới về:
+A. Quy định, sự minh bạch, dịch vụ và công nghệ tài chính
+B. Chỉ giá dầu mỏ
+C. Chỉ giá vàng
+D. Chỉ tỉ giá đô la
+Đáp án: A
+
+Sức mạnh tài chính của EU thể hiện ở các lĩnh vực:
+A. Ngân hàng, bảo hiểm, thị trường vốn
+B. Nông nghiệp, khai khoáng
+C. Du lịch, vận tải
+D. Giáo dục, y tế
+Đáp án: A
+
+Trung tâm tài chính lớn của EU và thế giới KHÔNG gồm thành phố nào?
+A. Phrăng-phuốc
+B. Pa-ri
+C. Am-xtéc-đam
+D. Xin-ga-po
+Đáp án: D
+
+Ngành sản xuất nào của EU có vị trí cao trên thế giới?
+A. Khai thác than
+B. Chế tạo máy, hoá chất, hàng không - vũ trụ, hàng tiêu dùng
+C. Dệt may giá rẻ
+D. Chế biến thuỷ sản
+Đáp án: B
+
+Thị phần xuất khẩu dược phẩm của EU năm 2021 là:
+A. 42,9%
+B. 52,9%
+C. 62,9%
+D. 72,9%
+Đáp án: C
+
+Thị phần xuất khẩu máy bay của EU năm 2021 là:
+A. 39,3%
+B. 49,3%
+C. 59,3%
+D. 69,3%
+Đáp án: D
+
+Thị phần xuất khẩu ô tô của EU năm 2021 là:
+A. 29,7%
+B. 39,7%
+C. 49,7%
+D. 59,7%
+Đáp án: C
+
+Thị phần xuất khẩu máy công cụ của EU năm 2021 là:
+A. 35,1%
+B. 45,1%
+C. 55,1%
+D. 65,1%
+Đáp án: C
+
+Bốn quyền tự do của EU là:
+A. Di chuyển, lưu thông dịch vụ, hàng hoá, tiền vốn
+B. Ngôn luận, báo chí, tín ngưỡng, hội họp
+C. Học tập, việc làm, y tế, nhà ở
+D. Xuất khẩu, nhập khẩu, đầu tư, vay vốn
+Đáp án: A
+
+Trên cơ sở bốn quyền tự do, EU xây dựng:
+A. Liên minh quân sự
+B. Thị trường chung
+C. Khu vực biên giới kín
+D. Hệ thống thuế riêng từng nước
+Đáp án: B
+
+Thị trường chung của EU vận hành theo nguyên tắc nào?
+A. Độc quyền nhà nước
+B. Hợp tác chặt chẽ, cạnh tranh bình đẳng, thủ tục minh bạch, hợp lí
+C. Bảo hộ sản xuất trong nước
+D. Hạn chế lưu thông hàng hoá
+Đáp án: B
+
+Thị trường chung của EU có tác dụng:
+A. Tăng rào cản thương mại
+B. Thúc đẩy chuyên môn hoá, tạo việc làm, giảm rào cản thương mại
+C. Giảm số lượng việc làm
+D. Hạn chế cải thiện kinh doanh
+Đáp án: B
+
+Công dân EU có quyền:
+A. Chỉ sống ở nước mình
+B. Tự do sinh sống, làm việc và được đảm bảo an toàn ở bất kì đâu trong EU
+C. Chỉ làm việc khi có thị thực
+D. Chỉ du lịch trong khối
+Đáp án: B
+
+Chính sách quốc phòng và an ninh chung của EU nhằm:
+A. Mở rộng lãnh thổ
+B. Bảo vệ hoà bình, an ninh và ổn định trong khu vực
+C. Cạnh tranh vũ khí với Hoa Kỳ
+D. Thay thế NATO
+Đáp án: B
+
+Hợp tác an ninh chung của EU tăng cường phòng chống:
+A. Tội phạm, khủng bố, nhập cư bất hợp pháp, dịch bệnh
+B. Thiên tai, hạn hán
+C. Lạm phát, thất nghiệp
+D. Cạnh tranh thương mại
+Đáp án: A
+
+Về công lí, EU thiết lập các thủ tục chung để:
+A. Mỗi nước tự xét xử độc lập
+B. Thực thi công lí nhanh chóng, bình đẳng; phán quyết nước này áp dụng được ở nước khác
+C. Bãi bỏ hệ thống toà án quốc gia
+D. Chỉ xử lí án kinh tế
+Đáp án: B
+
+Mức độ cao nhất trong hợp tác khu vực là:
+A. Khu vực mậu dịch tự do
+B. Liên minh thuế quan
+C. Thị trường chung
+D. Liên minh kinh tế và tiền tệ
+Đáp án: D
+
+Các quốc gia trong liên minh kinh tế và tiền tệ thống nhất thực hiện:
+A. Chính sách kinh tế chung, hệ thống tiền tệ chung, chính sách tiền tệ chung
+B. Chỉ chính sách thuế riêng
+C. Chỉ chính sách quân sự
+D. Mỗi nước một đồng tiền
+Đáp án: A
+
+Liên minh kinh tế và tiền tệ giúp EU:
+A. Giá cả thiếu minh bạch
+B. Hạn chế di chuyển lao động
+C. Tăng cường thương mại, lao động hàng hoá di chuyển dễ, cạnh tranh công bằng hơn
+D. Giảm liên kết giữa các nước
+Đáp án: C
+
+Đồng tiền chung của EU là:
+A. Đô la
+B. Bảng Anh
+C. Phrăng
+D. Ơ-rô
+Đáp án: D
+
+Trên thế giới, đồng Ơ-rô giúp EU:
+A. Phụ thuộc hơn vào đồng đô la
+B. Bảo vệ kinh tế, tài chính khỏi khủng hoảng, giảm phụ thuộc vào tiền tệ khác
+C. Tăng chi phí kinh doanh
+D. Hạn chế sản xuất
+Đáp án: B
+
+Trong khu vực, đồng Ơ-rô thúc đẩy:
+A. Đầu tư xuyên biên giới, ổn định tài chính, hỗ trợ lẫn nhau
+B. Bảo hộ thị trường từng nước
+C. Chia cắt thị trường
+D. Giảm đầu tư nước ngoài
+Đáp án: A
+
+Hạn chế (rủi ro) của đồng tiền chung là:
+A. Không có rủi ro nào
+B. Có thể gây khó khăn cho nền kinh tế một số nước
+C. Làm tăng quyền tự chủ tiền tệ
+D. Làm giảm minh bạch giá cả
+Đáp án: B
+
+Trong chuyển đổi kĩ thuật số, EU hợp tác để:
+A. Đóng cửa thị trường số
+B. Điều tiết thị trường toàn cầu, thiết lập tiêu chuẩn công nghệ, kiểm soát dữ liệu
+C. Chỉ sản xuất phần cứng
+D. Cấm công nghệ nước ngoài
+Đáp án: B
+
+Lĩnh vực hợp tác công nghệ của EU gồm:
+A. AI, điện toán đám mây, thiết bị di động, công nghệ lượng tử
+B. Khai thác than, dầu mỏ
+C. Dệt may, da giày
+D. Nông nghiệp truyền thống
+Đáp án: A
+
+Mục tiêu phát triển bền vững mà các nước EU thống nhất thực hiện là:
+A. Kinh tế nâu
+B. Kinh tế xanh
+C. Kinh tế tập trung
+D. Kinh tế tự cung tự cấp
+Đáp án: B
+
+Các hoạt động phát triển bền vững của EU tập trung vào:
+A. Tăng trưởng nhanh bất chấp môi trường
+B. Chỉ bảo vệ môi trường
+C. Tăng trưởng cân bằng, tiến bộ xã hội, bảo vệ môi trường, khai thác hiệu quả tài nguyên
+D. Chỉ khai thác tài nguyên
+Đáp án: C
+
+Thách thức hiện nay của EU là:
+A. Thiếu đồng tiền chung
+B. Cạnh tranh từ các trung tâm kinh tế khác, chênh lệch trình độ giữa các thành viên
+C. Không có thị trường chung
+D. Thiếu thể chế điều hành
+Đáp án: B
+
+Hội đồng châu Âu thể hiện vai trò nào sau đây?
+A. Cơ quan hành pháp điều hành hằng ngày
+B. Cơ quan quyền lực cao nhất, quyết định đường lối chính trị của EU
+C. Cơ quan xét xử tối cao
+D. Cơ quan đại diện chính phủ các bộ trưởng
+Đáp án: B
+
+Uỷ ban châu Âu gồm:
+A. Các nguyên thủ quốc gia
+B. Các nghị sĩ được bầu
+C. Chủ tịch, Uỷ viên và các ban chức năng
+D. Các thẩm phán
+Đáp án: C
+
+Về thể chế, EU ngày càng:
+A. Lỏng lẻo hơn
+B. Hoàn thiện theo hướng gắn kết chặt chẽ hơn
+C. Mất vai trò đối ngoại
+D. Giảm quyền lực
+Đáp án: B
+
+Quy mô của EU ngày càng mở rộng về:
+A. Chỉ số thành viên
+B. Chỉ diện tích
+C. Số thành viên, diện tích, số dân và GDP
+D. Chỉ GDP
+Đáp án: C
+
+Sức mạnh tổng hợp của các quốc gia và chiến lược phát triển bền vững đã:
+A. Làm suy yếu EU
+B. Định hình vị thế đặc biệt của EU trong nền kinh tế thế giới
+C. Chia rẽ các thành viên
+D. Giảm sức cạnh tranh của EU
+Đáp án: B`;
+
+const $=s=>document.getElementById(s);
+let bank=[],Q=[],cur=0,ans=[],instant=true;
+const ctx=window.AudioContext||window.webkitAudioContext;let ac;
+function tone(fr,d,t='sine',st=0){try{ac=ac||new ctx();const o=ac.createOscillator(),g=ac.createGain();o.type=t;o.frequency.value=fr;o.connect(g);g.connect(ac.destination);const n=ac.currentTime+st;g.gain.setValueAtTime(.2,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.start(n);o.stop(n+d)}catch(e){}}
+const sOk=()=>{tone(660,.15,'sine',0);tone(880,.25,'sine',.13)},sNo=()=>{tone(220,.25,'sawtooth',0);tone(150,.35,'sawtooth',.2)};
+function parse(t){return t.replace(/\r/g,'').trim().split(/\n\s*\n/).map(b=>{
+ const L=b.split('\n').map(x=>x.trim()).filter(Boolean);let a=-1,o=[],q=[];
+ L.forEach(l=>{let m;if(m=l.match(/^đ[áa]p\s*[áa]n\s*[:\-]?\s*([A-D])/i))a=m[1].toUpperCase().charCodeAt(0)-65;
+
+ else if(m=l.match(/^([A-Da-d])\s*[\.\):]\s*(.+)/))o.push(m[2]);else if(!o.length)q.push(l)});
+ return{q:q.join(' ').replace(/^câu\s*\d+\s*[:.\)]?\s*/i,''),o,a}}).filter(x=>x.q&&x.o.length>=2&&x.a>=0&&x.a<x.o.length)}
+const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function load(t){const p=parse(t);if(p.length){bank=p;$('cnt').textContent='('+bank.length+' câu)'}return p.length}
+function show(id){['setup','quiz','res'].forEach(x=>$(x).classList.toggle('hide',x!==id))}
+$('bStart').onclick=()=>{
+ if(!bank.length)return;instant=!$('oE').checked;
+ Q=bank.map(x=>({q:x.q,o:x.o.map((t,i)=>({t,c:i===x.a}))}));
+ if($('oA').checked)Q.forEach(x=>shuf(x.o));
+ if($('oQ').checked)shuf(Q);
+ ans=Q.map(()=>null);cur=0;show('quiz');render();window.scrollTo(0,0)};
+function render(){
+ const x=Q[cur],a=ans[cur],done=instant&&a!==null;
+ $('pg').textContent='Câu '+(cur+1)+' / '+Q.length;
+ $('sc').textContent=instant?('✔ '+ans.filter((v,i)=>v!==null&&Q[i].o[v].c).length+'  ✘ '+ans.filter((v,i)=>v!==null&&!Q[i].o[v].c).length):('Đã trả lời: '+ans.filter(v=>v!==null).length);
+ $('pb').style.width=(ans.filter(v=>v!==null).length/Q.length*100)+'%';
+ $('qt').textContent=x.q;$('fb').textContent='';$('fb').className='fb';
+ $('ops').innerHTML='';
+ x.o.forEach((p,i)=>{const b=document.createElement('button');b.className='op';
+  b.innerHTML='<b>'+String.fromCharCode(65+i)+'</b><span></span>';b.lastChild.textContent=p.t;
+  if(done){b.disabled=true;if(p.c)b.classList.add('ok');else if(i===a)b.classList.add('no')}
+  else if(a===i)b.classList.add('sel');
+  b.onclick=()=>pick(i);$('ops').appendChild(b)});
+ if(done){const r=x.o[a].c;$('fb').className='fb '+(r?'ok':'no');$('fb').textContent=r?'✔ Chính xác!':'✘ Sai rồi. Đáp án đúng: '+String.fromCharCode(65+x.o.findIndex(p=>p.c))+'. '+x.o.find(p=>p.c).t}
+ $('bPrev').disabled=cur===0;$('bNext').textContent=cur===Q.length-1?'Hoàn thành ✔':'Câu sau →'}
+function pick(i){if(instant&&ans[cur]!==null)return;ans[cur]=i;if(instant)(Q[cur].o[i].c?sOk:sNo)();render()}
+$('bPrev').onclick=()=>{if(cur>0){cur--;render()}};
+$('bNext').onclick=()=>{if(cur<Q.length-1){cur++;render();window.scrollTo(0,0)}else finish()};
+$('bQuit').onclick=()=>{if(confirm('Thoát bài làm hiện tại?'))show('setup')};
 function finish(){
-  clearInterval(timer);
-  const sec=Math.floor((Date.now()-t0)/1000),n=run.length,ok=res.filter(r=>r.ok).length,pct=Math.round(ok/n*100);
-  $('quiz').classList.add('hide');$('res').classList.remove('hide');
-  $('pc').textContent=ok+' / '+n+' ('+pct+'%)';
-  $('verdict').textContent=pct>=80?'Xuất sắc! 🎉':pct>=50?'Khá ổn, cố thêm chút nữa nhé 💪':'Cần ôn lại thêm 📚';
-  const mm=Math.floor(sec/60)+' phút '+sec%60+' giây';
-  $('stats').innerHTML=[['Tổng số câu',n],['Đúng ✔',ok],['Sai ✘',n-ok],['Tỉ lệ đúng',pct+'%'],['Thời gian',mm],['TB mỗi câu',(sec/n).toFixed(1)+' giây']]
-    .map(s=>'<div class="st"><strong>'+s[1]+'</strong><span class="mu">'+s[0]+'</span></div>').join('');
-  const rv=$('review');rv.innerHTML='';
-  run.forEach((q,k)=>{
-    const r=res[k],d=document.createElement('div');d.className='rv';
-    const h=document.createElement('div');h.innerHTML='<b>Câu '+(k+1)+'.</b> ';h.append(q.q);
-    const a=document.createElement('div');a.className='fb '+(r.ok?'ok':'no');
-    a.textContent=(r.ok?'✔ Đúng: ':'✘ Bạn chọn '+'ABCD'[r.pick]+'. '+q.o[r.pick].t+' — Đáp án đúng: ')+'ABCD'[r.right]+'. '+q.o[r.right].t;
-    d.append(h,a);rv.appendChild(d);
-  });
-  $('wrongOnly').disabled=ok===n;tick();upd();
-  window.scrollTo(0,0);
-}
-$('go').onclick=()=>{
-  bank=parse($('src').value);
-  if(!bank.length){$('msg').textContent='Không đọc được câu hỏi nào, hãy kiểm tra định dạng.';return}
-  $('msg').textContent='';start(bank);
-};
-$('again').onclick=()=>start(bank);
-$('wrongOnly').onclick=()=>start(run.filter((q,k)=>!res[k].ok).map(q=>q.src));
-$('home').onclick=()=>{$('ft').classList.add('hide');$('res').classList.add('hide');$('setup').classList.remove('hide')};
-$('quit').onclick=()=>{if(confirm('Thoát bài làm hiện tại?')){clearInterval(timer);$('ft').classList.add('hide');$('quiz').classList.add('hide');$('setup').classList.remove('hide')}};
-</script>
-</body>
-</html>
+ const un=ans.filter(v=>v===null).length;
+ if(un&&!confirm('Còn '+un+' câu chưa trả lời. Vẫn nộp bài?'))return;
+ const ok=ans.filter((v,i)=>v!==null&&Q[i].o[v].c).length,bad=Q.length-ok;
+ let h='<h2 style="margin-top:0">🎯 Kết quả</h2><div class="stats"><div style="color:var(--ok)"><b>'+ok+'</b>Đúng</div><div style="color:var(--no)"><b>'+bad+'</b>Sai</div><div><b>'+Math.round(ok/Q.length*100)+'%</b>Điểm</div></div>';
+ if(un)h+='<p class="hint">Trong đó '+un+' câu chưa trả lời.</p>';
+ h+=bad?'<h3>Các câu sai và đáp án đúng</h3>':'<h3>🎉 Tuyệt vời, bạn đúng hết!</h3>';
+ const d=document.createElement('div');
+ Q.forEach((x,i)=>{const v=ans[i];if(v!==null&&x.o[v].c)return;const w=document.createElement('div');w.className='wrong';
+  const L=k=>String.fromCharCode(65+k);const c=x.o.findIndex(p=>p.c);
+  const p1=document.createElement('p'),p2=document.createElement('p'),p3=document.createElement('p');
+  p1.innerHTML='<b></b>';p1.firstChild.textContent='Câu '+(i+1)+': '+x.q;
+  p2.textContent='✘ Bạn chọn: '+(v===null?'(chưa trả lời)':L(v)+'. '+x.o[v].t);
+  p3.style.color='var(--ok)';p3.style.fontWeight='700';p3.textContent='✔ Đáp án đúng: '+L(c)+'. '+x.o[c].t;
+  w.append(p1,p2,p3);d.appendChild(w)});
+ $('res').innerHTML=h;$('res').appendChild(d);
+ const r=document.createElement('div');r.className='row';
+ r.innerHTML='<button class="btn" id="rA">🔁 Làm lại</button><button class="btn sec" id="rB">⚙ Đổi tuỳ chọn / nhập đề</button>';
+ $('res').appendChild(r);$('rA').onclick=()=>$('bStart').click();$('rB').onclick=()=>show('setup');
+ show('res');window.scrollTo(0,0);(ok/Q.length>=.5?sOk:sNo)()}
+load(RAW);
+</script></body></html>
