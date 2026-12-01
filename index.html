@@ -39,8 +39,10 @@ textarea{width:100%;min-height:200px;border:2px dashed var(--pr);border-radius:1
 .wrong{border-left:5px solid var(--no);padding:10px 14px;margin:10px 0;background:var(--nob);border-radius:10px}
 .wrong p{margin:4px 0}.hide{display:none}
 </style></head><body>
-<header><h1>Trắc nghiệm Liên minh châu Âu (EU)</h1><p>70 câu · xáo trộn · chấm điểm cuối bài</p></header>
+<header><h1>📚 Ôn tập trắc nghiệm</h1><p id="sub"></p></header>
 <main>
+<div class="card" id="subj"><b>Chọn môn:</b><div class="row"><button class="btn" id="sGeo">🌍 Địa lý</button><button class="btn sec" id="sHis">📜 Lịch sử</button></div></div>
+
 <section class="card" id="setup">
 <h3 style="margin-top:0">Tuỳ chọn <span id="cnt" style="color:var(--mu);font-weight:500"></span></h3>
 <label class="chk"><input type="checkbox" id="oQ">Xáo trộn câu hỏi</label>
@@ -317,7 +319,7 @@ A. Thứ nhất
 B. Thứ hai
 C. Thứ ba
 D. Thứ năm
-Đáp án: A
+Đáp án: B
 
 Đầu tư của EU tập trung nhiều vào các lĩnh vực:
 A. Nông nghiệp, lâm nghiệp
@@ -578,6 +580,706 @@ C. Chia rẽ các thành viên
 D. Giảm sức cạnh tranh của EU
 Đáp án: B`;
 
+const RAW2=`Thực dân phương Tây bắt đầu xâm lược Đông Nam Á từ thời gian nào?
+A. Đầu thế kỉ XVI
+B. Đầu thế kỉ XVIII
+C. Giữa thế kỉ XIX
+D. Đầu thế kỉ XX
+Đáp án: A
+
+Bối cảnh Đông Nam Á khi thực dân phương Tây xâm lược là:
+A. Chế độ phong kiến đang cực thịnh
+B. Chế độ phong kiến suy thoái, khủng hoảng
+C. Đã là thuộc địa của châu Âu
+D. Đã hoàn thành công nghiệp hoá
+Đáp án: B
+
+Ban đầu thực dân phương Tây xâm nhập Đông Nam Á thông qua:
+A. Chiến tranh quy mô lớn
+B. Hiệp ước quân sự
+C. Thương điếm và mở rộng giao thương
+D. Viện trợ nhân đạo
+Đáp án: C
+
+Đối tượng đầu tiên thu hút sự chú ý của thực dân phương Tây là:
+A. Đông Nam Á lục địa
+B. Đông Nam Á hải đảo
+C. Vương quốc Xiêm
+D. Ba nước Đông Dương
+Đáp án: B
+
+Giữa thế kỉ XVI, nước nào xâm lược Phi-lip-pin?
+A. Hà Lan
+B. Anh
+C. Pháp
+D. Tây Ban Nha
+Đáp án: D
+
+Năm 1898, Phi-lip-pin trở thành thuộc địa của:
+A. Mỹ
+B. Anh
+C. Hà Lan
+D. Nhật Bản
+Đáp án: A
+
+Hà Lan bắt đầu xâm nhập In-đô-nê-xi-a vào thời gian nào?
+A. Đầu thế kỉ XVI
+B. Cuối thế kỉ XVI
+C. Giữa thế kỉ XVII
+D. Đầu thế kỉ XX
+Đáp án: B
+
+Hà Lan hoàn thành việc kiểm soát In-đô-nê-xi-a vào:
+A. Cuối thế kỉ XVII
+B. Đầu thế kỉ XVIII
+C. Giữa thế kỉ XIX
+D. Đầu thế kỉ XX
+Đáp án: C
+
+Đầu thế kỉ XX, thực dân Anh cai trị toàn bộ lãnh thổ các nước nào?
+A. Ma-lai-xi-a, Xin-ga-po, Bru-nây
+B. Việt Nam, Lào, Cam-pu-chia
+C. Phi-lip-pin, Thái Lan
+D. In-đô-nê-xi-a, Mi-an-ma
+Đáp án: A
+
+Quá trình xâm lược Đông Nam Á lục địa bắt đầu vào:
+A. Thế kỉ XVI
+B. Thế kỉ XVII
+C. Thế kỉ XIX
+D. Thế kỉ XX
+Đáp án: C
+
+Thực dân Anh tiến hành mấy lần chiến tranh xâm lược Miến Điện?
+A. 2 lần
+B. 3 lần
+C. 4 lần
+D. 5 lần
+Đáp án: B
+
+Các cuộc chiến tranh xâm lược Miến Điện của thực dân Anh diễn ra trong khoảng:
+A. 1824 – 1885
+B. 1858 – 1893
+C. 1744 – 1829
+D. 1825 – 1830
+Đáp án: A
+
+Thực dân Pháp bắt đầu xâm lược Việt Nam năm nào?
+A. 1824
+B. 1858
+C. 1885
+D. 1893
+Đáp án: B
+
+Giai đoạn 1858 – 1893, thực dân Pháp mở rộng xâm lược sang:
+A. Thái Lan và Mi-an-ma
+B. Phi-lip-pin và In-đô-nê-xi-a
+C. Cam-pu-chia và Lào
+D. Ma-lai-xi-a và Bru-nây
+Đáp án: C
+
+Vương quốc Xiêm có đặc điểm nào sau đây?
+A. Bị Anh cai trị trực tiếp
+B. Là thuộc địa của Pháp
+C. Giữ được độc lập nhưng bị lệ thuộc nước ngoài
+D. Là thuộc địa của Mỹ
+Đáp án: C
+
+Xiêm là “vùng đệm” giữa khu vực thuộc địa của:
+A. Anh và Pháp
+B. Pháp và Hà Lan
+C. Anh và Mỹ
+D. Tây Ban Nha và Hà Lan
+Đáp án: A
+
+Điểm chung trong chính sách cai trị chính trị của thực dân ở Đông Nam Á là:
+A. Xoá bỏ hoàn toàn phong kiến địa phương
+B. Duy trì thế lực phong kiến địa phương làm công cụ cai trị
+C. Trao quyền tự trị cho người bản xứ
+D. Cho các nước tự lập hiến pháp
+Đáp án: B
+
+Quyền hành chính, lập pháp, tư pháp, ngoại giao, quân sự ở thuộc địa tập trung trong tay:
+A. Vua địa phương
+B. Nhân dân bản xứ
+C. Đại diện chính quyền thực dân
+D. Hội đồng làng xã
+Đáp án: C
+
+Chính sách “chia để trị” nhằm mục đích:
+A. Phát triển đoàn kết dân tộc
+B. Chia rẽ, làm suy yếu sức mạnh dân tộc
+C. Giúp các nước tự trị
+D. Tăng đầu tư nước ngoài
+Đáp án: B
+
+Thực dân chú trọng xây dựng quân đội ở thuộc địa nhằm:
+A. Giúp dân bản xứ phát triển
+B. Chống lại thực dân khác
+C. Bảo vệ bộ máy cai trị, đàn áp phản kháng
+D. Mở rộng giao thương
+Đáp án: C
+
+Về kinh tế, thực dân biến Đông Nam Á thành nơi:
+A. Sản xuất công nghệ cao
+B. Cung cấp nguyên liệu và thị trường tiêu thụ cho chính quốc
+C. Xuất khẩu vốn
+D. Tự cung tự cấp
+Đáp án: B
+
+Về văn hoá – xã hội, thực dân kìm hãm người dân trong tình trạng:
+A. Giàu có, phát triển
+B. Hiện đại hoá
+C. Lạc hậu, nghèo đói
+D. Bình đẳng
+Đáp án: C
+
+Chính sách văn hoá của thực dân đã:
+A. Làm xói mòn giá trị truyền thống
+B. Bảo tồn mọi giá trị truyền thống
+C. Phát huy văn hoá bản địa
+D. Xoá bỏ mọi tôn giáo
+Đáp án: A
+
+Người tiến hành cải cách ở Xiêm là vua:
+A. Ra-ma I
+B. Ra-ma III
+C. Ra-ma V
+D. Ra-ma IX
+Đáp án: C
+
+Từ năm 1892, Ra-ma V tiến hành cải cách:
+A. Hành chính theo mô hình phương Tây
+B. Quân sự theo mô hình Nhật
+C. Văn hoá theo mô hình Trung Quốc
+D. Tôn giáo
+Đáp án: A
+
+Năm 1898, nhà vua Xiêm công bố:
+A. Hiến pháp đầu tiên
+B. Luật đất đai
+C. Chương trình giáo dục đầu tiên
+D. Hiệp ước ngoại giao
+Đáp án: C
+
+Năm 1897, Ra-ma V có hoạt động ngoại giao nào?
+A. Công du sang các nước châu Âu
+B. Công du sang Mỹ
+C. Tuyên chiến với Anh
+D. Xây dựng đường sắt
+Đáp án: A
+
+Trong chuyến công du 1897, Ra-ma V gặp đại diện chính phủ các nước:
+A. Anh, Pháp, Đức, Nga
+B. Mỹ, Nhật, Trung Quốc, Ấn Độ
+C. Hà Lan, Bồ Đào Nha, Tây Ban Nha, Ý
+D. Việt Nam, Lào, Cam-pu-chia, Mã Lai
+Đáp án: A
+
+Năm 1907, Xiêm kí hiệp ước đồng ý cắt một số vùng lãnh thổ ở Lào, Cam-pu-chia cho:
+A. Anh
+B. Pháp
+C. Hà Lan
+D. Mỹ
+Đáp án: B
+
+Năm 1909, Xiêm cắt vùng lãnh thổ Mã Lai cho:
+A. Pháp
+B. Hà Lan
+C. Anh
+D. Đức
+Đáp án: C
+
+Từ sau nửa thế kỉ XIX, trung tâm buôn bán của khu vực là:
+A. Gia-các-ta
+B. Ma-ni-la
+C. Xin-ga-po
+D. Băng Cốc
+Đáp án: D
+
+Về nông nghiệp, Xiêm áp dụng biện pháp:
+A. Tăng thuế nông nghiệp
+B. Miễn trừ và giảm thuế nông nghiệp
+C. Cấm xuất khẩu lúa gạo
+D. Quốc hữu hoá ruộng đất
+Đáp án: B
+
+Đầu thế kỉ XX, Xiêm ban hành:
+A. Quy định quản lí ruộng đất hiện đại
+B. Lệnh đóng cửa biên giới
+C. Luật cấm thương mại
+D. Chế độ nô lệ
+Đáp án: A
+
+Chính sách kinh tế của Xiêm khuyến khích đầu tư vào:
+A. Chỉ nông nghiệp
+B. Các ngành công nghiệp, đường sắt
+C. Chỉ khai thác mỏ
+D. Chỉ thuỷ sản
+Đáp án: B
+
+Cải cách ở Xiêm đưa nước này phát triển theo con đường:
+A. Xã hội chủ nghĩa
+B. Phong kiến chuyên chế
+C. Tư bản chủ nghĩa
+D. Thuộc địa nửa phong kiến
+Đáp án: C
+
+Ý nghĩa của cải cách ở Xiêm là:
+A. Làm suy yếu kinh tế
+B. Thúc đẩy sản xuất phát triển, mở cửa cho hàng hoá xuất khẩu
+C. Biến Xiêm thành thuộc địa
+D. Đóng cửa với thế giới
+Đáp án: B
+
+Cuộc khởi nghĩa của Đi-pô-nê-gô-rô diễn ra trong thời gian:
+A. 1744 – 1829
+B. 1825 – 1830
+C. 1861 – 1892
+D. 1824 – 1885
+Đáp án: B
+
+Cuộc khởi nghĩa Đi-pô-nê-gô-rô diễn ra ở:
+A. Phi-lip-pin
+B. Mi-an-ma
+C. In-đô-nê-xi-a
+D. Cam-pu-chia
+Đáp án: C
+
+Lực lượng tham gia khởi nghĩa Đi-pô-nê-gô-rô gồm:
+A. Chỉ binh lính Hà Lan
+B. Lãnh chúa, người dân đảo Gia-va và các đảo khác
+C. Chỉ giai cấp công nhân
+D. Chỉ thương nhân
+Đáp án: B
+
+Kết quả của khởi nghĩa Đi-pô-nê-gô-rô là:
+A. Thắng lợi
+B. Thất bại
+C. Giành độc lập
+D. Kí hiệp ước hoà bình
+Đáp án: B
+
+Ý nghĩa của khởi nghĩa Đi-pô-nê-gô-rô:
+A. Gây tổn thất nặng nề cho chính quyền thực dân
+B. Chấm dứt đấu tranh ở In-đô-nê-xi-a
+C. Giành độc lập ngay lập tức
+D. Không có ý nghĩa
+Đáp án: A
+
+Khởi nghĩa Đa-ga-hô ở Bô-hô diễn ra trong khoảng thời gian:
+A. 1825 – 1830
+B. 1861 – 1892
+C. 1744 – 1829
+D. 1858 – 1893
+Đáp án: C
+
+Đa-ga-hô đấu tranh chống thực dân nào?
+A. Hà Lan
+B. Tây Ban Nha
+C. Anh
+D. Pháp
+Đáp án: B
+
+Cuộc khởi nghĩa Đa-ga-hô có bao nhiêu người dân tham gia?
+A. 2 000
+B. 10 000
+C. 20 000
+D. 200 000
+Đáp án: C
+
+Cuộc khởi nghĩa Đa-ga-hô có điểm đáng chú ý nào?
+A. Ngắn nhất lịch sử
+B. Kéo dài nhất (1744 – 1829)
+C. Do người Hà Lan lãnh đạo
+D. Thắng lợi hoàn toàn
+Đáp án: B
+
+Đa-ga-hô trở thành:
+A. Người đứng đầu chính quyền thực dân
+B. Vua của Phi-lip-pin
+C. Biểu tượng tinh thần của cuộc đấu tranh chống thực dân Tây Ban Nha
+D. Nhà ngoại giao
+Đáp án: C
+
+Đấu tranh chống thực dân Tây Ban Nha ở Phi-lip-pin kéo dài:
+A. Hơn 3 thế kỉ
+B. Khoảng 10 năm
+C. Khoảng 50 năm
+D. Hơn 1 thế kỉ
+Đáp án: A
+
+Ở Miến Điện, phong trào đấu tranh có hình thức nổi bật nào?
+A. Đàm phán hoà bình
+B. Chiến tranh du kích lan rộng cả nước
+C. Bãi công
+D. Cải cách
+Đáp án: B
+
+Phong trào chống Pháp ở bán đảo Đông Dương bùng nổ mạnh mẽ từ:
+A. Đầu thế kỉ XVI
+B. Giữa thế kỉ XVII
+C. Nửa sau thế kỉ XIX
+D. Đầu thế kỉ XX
+Đáp án: C
+
+Từ năm 1858, phong trào chống Pháp ở Việt Nam lan ra:
+A. Nam Kỳ, Bắc Kỳ
+B. Xiêm
+C. Mã Lai
+D. Phi-lip-pin
+Đáp án: A
+
+Cuộc khởi nghĩa của Hoàng thân Si-vô-tha diễn ra ở:
+A. Lào
+B. Cam-pu-chia
+C. Việt Nam
+D. Thái Lan
+Đáp án: B
+
+Cuộc khởi nghĩa của Si-vô-tha diễn ra trong thời gian:
+A. 1861 – 1892
+B. 1825 – 1830
+C. 1744 – 1829
+D. 1824 – 1885
+Đáp án: A
+
+Giai đoạn 1 của đấu tranh giành độc lập ở Đông Nam Á là:
+A. 1920 – 1945
+B. Từ cuối thế kỉ XIX đến năm 1920
+C. 1945 – 1975
+D. 1954 – 1975
+Đáp án: B
+
+Giai đoạn 1 đánh dấu sự ra đời và phát triển của:
+A. Giai cấp địa chủ
+B. Giai cấp vô sản
+C. Giai cấp quý tộc
+D. Giai cấp thương nhân
+Đáp án: B
+
+Giai đoạn 1, phong trào theo ý thức hệ phong kiến dần được thay bằng:
+A. Xu hướng tư sản
+B. Xu hướng quân chủ
+C. Xu hướng tôn giáo
+D. Xu hướng thực dân
+Đáp án: A
+
+Giai đoạn 2 của đấu tranh giành độc lập ở Đông Nam Á là:
+A. Cuối XIX – 1920
+B. 1920 – 1945
+C. 1945 – 1975
+D. 1975 – 1990
+Đáp án: B
+
+Đặc điểm của giai đoạn 1920 – 1945 là:
+A. Giai cấp vô sản bước lên vũ đài chính trị, ra đời Đảng Cộng sản
+B. Phong trào chấm dứt
+C. Các nước đã giành độc lập hoàn toàn
+D. Chỉ có đấu tranh tôn giáo
+Đáp án: A
+
+Đảng Cộng sản ra đời ở các nước nào trong giai đoạn 1920 – 1945?
+A. In-đô-nê-xi-a, Việt Nam, Mã Lai, Xiêm
+B. Phi-lip-pin, Bru-nây
+C. Xin-ga-po, Mi-an-ma
+D. Tất cả đều sai
+Đáp án: A
+
+Giai đoạn 3 của đấu tranh giành độc lập ở Đông Nam Á là:
+A. 1920 – 1945
+B. 1945 – 1975
+C. 1858 – 1893
+D. 1975 – 2000
+Đáp án: B
+
+Đặc điểm giai đoạn 1945 – 1975 là:
+A. Bắt đầu bị xâm lược
+B. Hoàn thành cuộc đấu tranh giành độc lập dân tộc
+C. Ra đời giai cấp vô sản
+D. Chưa có phong trào đấu tranh
+Đáp án: B
+
+Từ năm 1954 – 1975, các nước Đông Nam Á:
+A. Lần lượt hoàn thành đấu tranh giành độc lập
+B. Lần lượt bị xâm lược
+C. Vẫn hoàn toàn lệ thuộc
+D. Sáp nhập thành một nước
+Đáp án: A
+
+Việt Nam, Lào, Cam-pu-chia giành độc lập bằng con đường:
+A. Chỉ đàm phán hoà bình
+B. Kháng chiến trường kì, gian khổ
+C. Mua lại chủ quyền
+D. Nhờ Liên hợp quốc
+Đáp án: B
+
+Các nước thuộc địa của Hà Lan, Anh, Mỹ giành độc lập bằng cách:
+A. Chỉ chiến tranh
+B. Kết hợp đấu tranh với đàm phán hoà bình kéo dài hàng thập kỉ
+C. Không đấu tranh
+D. Bị bỏ rơi
+Đáp án: B
+
+Hậu quả kinh tế của chế độ thực dân là:
+A. Phần lớn là nước nông nghiệp lạc hậu, lệ thuộc nước ngoài
+B. Công nghiệp hiện đại
+C. Giàu có
+D. Tự chủ kinh tế
+Đáp án: A
+
+Một số nước được coi là “vựa lúa” thế giới nhưng vẫn:
+A. Dư thừa lương thực
+B. Thiếu lương thực, đói kém triền miên
+C. Không trồng lúa
+D. Xuất khẩu vàng
+Đáp án: B
+
+Hậu quả chính trị của chế độ thực dân gồm:
+A. Chia để trị, chính sách ngu dân
+B. Xây dựng dân chủ
+C. Thống nhất dân tộc
+D. Phát triển giáo dục
+Đáp án: A
+
+Hậu quả văn hoá của chế độ thực dân:
+A. Bảo vệ giá trị truyền thống
+B. Chính sách nô dịch, áp đặt văn hoá ngoại lai ảnh hưởng tiêu cực
+C. Phát huy tối đa văn hoá bản địa
+D. Không ảnh hưởng gì
+Đáp án: B
+
+Ảnh hưởng tích cực về hạ tầng của chế độ thực dân là:
+A. Mở mang đường giao thông, xây dựng thành phố hải cảng mới
+B. Phá huỷ hạ tầng
+C. Đóng cửa cảng
+D. Cấm xây dựng
+Đáp án: A
+
+Ảnh hưởng tích cực khác của chế độ thực dân là:
+A. Cắt đứt với thị trường thế giới
+B. Gắn kết khu vực với thị trường thế giới, du nhập sản xuất công nghiệp
+C. Xoá bỏ chữ viết
+D. Cấm tôn giáo
+Đáp án: B
+
+Các yếu tố văn hoá phát triển do thực dân du nhập gồm:
+A. Chữ viết, tôn giáo, giáo dục
+B. Chỉ âm nhạc
+C. Chỉ kiến trúc
+D. Không có
+Đáp án: A
+
+Nước nào KHÔNG thuộc nhóm tiến hành công nghiệp hoá từ giữa những năm 50 thế kỉ XX?
+A. In-đô-nê-xi-a
+B. Phi-lip-pin
+C. Xin-ga-po
+D. Việt Nam
+Đáp án: D
+
+Việt Nam, Lào, Cam-pu-chia chuyển sang kinh tế thị trường, công nghiệp hoá từ:
+A. Giữa thập kỉ 50
+B. Cuối thập kỉ 80 – 90 của thế kỉ XX
+C. Đầu thế kỉ XX
+D. Thế kỉ XXI
+Đáp án: B
+
+Bru-nây điều chỉnh chính sách nhằm:
+A. Đóng cửa kinh tế
+B. Đa dạng hoá nền kinh tế
+C. Chỉ xuất khẩu lúa gạo
+D. Chỉ khai thác dầu
+Đáp án: B
+
+Mi-an-ma bắt đầu cải cách kinh tế từ:
+A. Giữa những năm 50
+B. Cuối thập kỉ 80
+C. Cuối năm 1998
+D. Năm 2010
+Đáp án: C
+
+Kết quả của quá trình tái thiết và phát triển sau độc lập là:
+A. Tốc độ tăng trưởng hằng năm ở mức cao, đời sống có chuyển biến căn bản
+B. Kinh tế suy thoái
+C. Trở lại làm thuộc địa
+D. Không thay đổi
+Đáp án: A
+
+Quốc gia nào KHÔNG thuộc quần đảo (Đông Nam Á hải đảo) nằm trong khu vực bị Anh cai trị toàn bộ đầu thế kỉ XX?
+A. Ma-lai-xi-a
+B. Xin-ga-po
+C. Bru-nây
+D. Phi-lip-pin
+Đáp án: D
+
+Cặp thực dân – thuộc địa nào sau đây là đúng?
+A. Hà Lan – In-đô-nê-xi-a
+B. Pháp – Phi-lip-pin
+C. Anh – Cam-pu-chia
+D. Mỹ – Việt Nam
+Đáp án: A
+
+Cặp nào sau đây KHÔNG đúng?
+A. Anh – Miến Điện
+B. Pháp – Việt Nam
+C. Tây Ban Nha – Phi-lip-pin
+D. Hà Lan – Lào
+Đáp án: D
+
+Nước nào ở Đông Nam Á giữ được nền độc lập, dù bị lệ thuộc?
+A. Vương quốc Xiêm
+B. Việt Nam
+C. Phi-lip-pin
+D. Miến Điện
+Đáp án: A
+
+Ba nước Đông Dương gồm:
+A. Việt Nam, Lào, Cam-pu-chia
+B. Thái Lan, Mi-an-ma, Lào
+C. Phi-lip-pin, Việt Nam, Lào
+D. In-đô-nê-xi-a, Việt Nam, Lào
+Đáp án: A
+
+Thái Lan ngày nay là tên gọi của:
+A. Miến Điện
+B. Vương quốc Xiêm
+C. Mã Lai
+D. Đông Dương
+Đáp án: B
+
+Mi-an-ma ngày nay là tên gọi của:
+A. Xiêm
+B. Mã Lai
+C. Miến Điện
+D. Bru-nây
+Đáp án: C
+
+So với Đông Nam Á hải đảo, quá trình xâm lược Đông Nam Á lục địa:
+A. Diễn ra sớm hơn
+B. Diễn ra muộn hơn
+C. Cùng thời điểm
+D. Không diễn ra
+Đáp án: B
+
+Nội dung cải cách nào sau đây KHÔNG phải của Xiêm?
+A. Cải cách hành chính theo mô hình phương Tây
+B. Chú trọng giáo dục
+C. Khuyến khích đầu tư công nghiệp, đường sắt
+D. Đóng cửa hoàn toàn với phương Tây
+Đáp án: D
+
+Phong trào đấu tranh ở In-đô-nê-xi-a tiếp tục lan rộng đến:
+A. Giữa thế kỉ XVII
+B. Cuối thế kỉ XIX – đầu thế kỉ XX
+C. Giữa thế kỉ XX
+D. Cuối thế kỉ XX
+Đáp án: B
+
+Các nước xuất phát đến độc lập dân tộc từ:
+A. Bối cảnh quốc tế, khu vực và điều kiện lịch sử cụ thể từng nước
+B. Quyết định của thực dân
+C. Viện trợ nước ngoài
+D. Ngẫu nhiên
+Đáp án: A
+
+Chính quyền thực dân tập trung quyền lực nhằm:
+A. Kiểm soát chặt chẽ thuộc địa
+B. Giao quyền cho dân bản xứ
+C. Trao trả độc lập
+D. Thành lập liên minh
+Đáp án: A
+
+Mục đích khai thác kinh tế của thực dân là phục vụ:
+A. Lợi ích của người dân thuộc địa
+B. Lợi ích của chính quốc
+C. Lợi ích của Liên hợp quốc
+D. Lợi ích của Xiêm
+Đáp án: B
+
+Phong trào du kích ở Miến Điện khiến thực dân Anh:
+A. Bị tổn hại nặng nề
+B. Chiến thắng dễ dàng
+C. Rút khỏi khu vực
+D. Không bị ảnh hưởng
+Đáp án: A
+
+Công tác giáo dục ở Xiêm trong cải cách được:
+A. Bỏ qua
+B. Chú trọng
+C. Cấm hoàn toàn
+D. Giao cho nước ngoài
+Đáp án: B
+
+Ảnh hưởng nào sau đây KHÔNG phải tích cực của chế độ thực dân?
+A. Mở mang giao thông
+B. Du nhập sản xuất công nghiệp
+C. Phát triển chữ viết, giáo dục
+D. Đói kém triền miên
+Đáp án: D
+
+Đông Nam Á hải đảo bị Tây Ban Nha xâm lược sớm nhất ở nước nào?
+A. Việt Nam
+B. Phi-lip-pin
+C. Lào
+D. Cam-pu-chia
+Đáp án: B
+
+Thực dân nào đã xâm lược ba nước Đông Dương?
+A. Anh
+B. Hà Lan
+C. Pháp
+D. Tây Ban Nha
+Đáp án: C
+
+Nước nào sau đây thuộc Đông Nam Á hải đảo?
+A. Lào
+B. Cam-pu-chia
+C. Phi-lip-pin
+D. Mi-an-ma
+Đáp án: C
+
+Chính sách ngu dân của thực dân để lại hậu quả nặng nề về lĩnh vực:
+A. Chính trị
+B. Ngoại giao
+C. Quân sự
+D. Thể thao
+Đáp án: A
+
+In-đô-nê-xi-a, Phi-lip-pin, Xin-ga-po tiến hành chiến lược công nghiệp hoá từ:
+A. Cuối thập kỉ 80
+B. Đầu thế kỉ XX
+C. Cuối năm 1998
+D. Giữa những năm 50 của thế kỉ XX
+Đáp án: D
+
+Việt Nam, Lào, Cam-pu-chia là khu vực thuộc địa của:
+A. Anh
+B. Pháp
+C. Hà Lan
+D. Mỹ
+Đáp án: B
+
+Giai đoạn nào phong trào theo ý thức hệ phong kiến dần được thay bằng phong trào theo xu hướng tư sản?
+A. Giai đoạn 3
+B. Giai đoạn 2
+C. Giai đoạn 1
+D. Sau năm 1975
+Đáp án: C
+
+Quốc gia nào bị thực dân Anh xâm lược qua 3 cuộc chiến tranh kéo dài hơn 60 năm?
+A. Xiêm
+B. Phi-lip-pin
+C. Cam-pu-chia
+D. Miến Điện (nay là Mi-an-ma)
+Đáp án: D
+
+Trong cải cách ở Xiêm, việc kí hiệp ước năm 1907 và 1909 liên quan đến:
+A. Mở cửa thương mại
+B. Xây đường sắt
+C. Cắt bỏ một số vùng lãnh thổ thuộc ảnh hưởng của Xiêm
+D. Thuế nông nghiệp
+Đáp án: C`;
+
 const $=s=>document.getElementById(s);
 let bank=[],Q=[],cur=0,ans=[],instant=true;
 const ctx=window.AudioContext||window.webkitAudioContext;let ac;
@@ -591,7 +1293,7 @@ function parse(t){return t.replace(/\r/g,'').trim().split(/\n\s*\n/).map(b=>{
  return{q:q.join(' ').replace(/^câu\s*\d+\s*[:.\)]?\s*/i,''),o,a}}).filter(x=>x.q&&x.o.length>=2&&x.a>=0&&x.a<x.o.length)}
 const shuf=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function load(t){const p=parse(t);if(p.length){bank=p;$('cnt').textContent='('+bank.length+' câu)'}return p.length}
-function show(id){['setup','quiz','res'].forEach(x=>$(x).classList.toggle('hide',x!==id))}
+function show(id){['setup','quiz','res'].forEach(x=>$(x).classList.toggle('hide',x!==id));$('subj').classList.toggle('hide',id==='quiz')}
 $('bStart').onclick=()=>{
  if(!bank.length)return;instant=!$('oE').checked;
  Q=bank.map(x=>({q:x.q,o:x.o.map((t,i)=>({t,c:i===x.a}))}));
@@ -636,5 +1338,7 @@ function finish(){
  r.innerHTML='<button class="btn" id="rA">🔁 Làm lại</button><button class="btn sec" id="rB">⚙ Đổi tuỳ chọn / nhập đề</button>';
  $('res').appendChild(r);$('rA').onclick=()=>$('bStart').click();$('rB').onclick=()=>show('setup');
  show('res');window.scrollTo(0,0);(ok/Q.length>=.5?sOk:sNo)()}
-load(RAW);
+const SUBJ={geo:[RAW,'🌍 Địa lý: Liên minh châu Âu (EU)'],his:[RAW2,'📜 Lịch sử: Đông Nam Á thời thuộc địa']};
+function setSubj(k){load(SUBJ[k][0]);$('sub').textContent=SUBJ[k][1]+' · '+bank.length+' câu';$('sGeo').className='btn'+(k==='geo'?'':' sec');$('sHis').className='btn'+(k==='his'?'':' sec');show('setup')}
+$('sGeo').onclick=()=>setSubj('geo');$('sHis').onclick=()=>setSubj('his');setSubj('geo');
 </script></body></html>
